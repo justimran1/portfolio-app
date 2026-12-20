@@ -1,28 +1,30 @@
-.input-field {
+.input-field,
+.parent input,
+.parent textarea {
   display: inline-block;
-  padding: 9px;
-  border-radius: 7px;
-  box-shadow: 0 0 9px 2px #141414;
-  margin: 12px 0;
   width: 100%;
-  background-color: #212121;
-  color: gray;
+  padding: 13px 15px;
+  margin: 8px 0;
+  color: var(--ink) !important;
+  background: #fff !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 12px;
+  box-shadow: none !important;
+  transition: border-color .2s ease, box-shadow .2s ease;
 }
-
-.input-field::placeholder {
-  color: gray;
-}
-
+.parent input::placeholder,
+.parent textarea::placeholder,
+.input-field::placeholder { color: #87918c; }
+.parent input:focus,
+.parent textarea:focus,
 .input-field:focus {
   outline: none;
-  box-shadow: 0 0 5px 2px purple;
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 3px rgba(227,107,79,.13) !important;
 }
-
+.parent h2 { color: var(--ink); }
 input:-webkit-autofill,
 input:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--ink);
   transition: background-color 600000s 0s, color 600000s 0s;
-}
-
-input[data-autocompleted] {
-  background-color: transparent !important;
 }
