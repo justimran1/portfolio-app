@@ -1,0 +1,41 @@
+name: Verify portfolio
+
+on:
+  push:
+    branches:
+      - portfolio-rebuild-v2
+  pull_request:
+    branches:
+      - portfolio-rebuild-v2
+
+permissions:
+  contents: write
+
+jobs:
+  install-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: Generate lockfile when absent
+        if: github.event_name == 'push'
+        run: npm install --package-lock-only --ignore-scripts
+      - name: Clean install
+        run: npm ci
+      - name: Production build
+        run: npm run build
+      - name: Commit generated lockfile
+        if: github.event_name == 'push'
+        run: |
+          if ! git diff --quiet -- package-lock.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add package-lock.json
+            git commit -m "chore: add generated npm lockfile"
+            git push
+          fi
