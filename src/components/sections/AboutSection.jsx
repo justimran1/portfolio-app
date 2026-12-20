@@ -15,7 +15,13 @@ export default function AboutSection() {
             <a className="text-action" href="https://www.linkedin.com/in/olubodunimran/" target="_blank" rel="noreferrer">More about my work <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <div className="about-section__signature" aria-hidden="true"><span>IO</span><span>Thoughtful work, made with care.</span></div>
+        <div className="about-section__signature">
+          <figure className="profile-portrait">
+            <img className="profile-portrait__image" src="/images/IMG_E2289.jpg" width="3024" height="3130" alt="Black-and-white portrait of Imran Olubodun in a white shirt and tie." loading="lazy" decoding="async" />
+            <figcaption>Imran Olubodun · Lagos, Nigeria</figcaption>
+          </figure>
+          <p className="about-section__signoff">Thoughtful work,<br /><em>made with care.</em></p>
+        </div>
       </Container>
     </section>
   );

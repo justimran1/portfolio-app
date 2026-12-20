@@ -8,41 +8,28 @@ const projects = [
     kind: "Book discovery · reviews",
     description: "A web application for discovering books and writing reviews.",
     technologies: ["Node.js", "Express", "PostgreSQL"],
-    visual: "ink",
-    visualLabel: "Editorial artwork placeholder for Ink & Echoes, not a product screenshot",
-    note: "Project artwork · not a screenshot",
+    portrait: "/images/01-reading-log-portrait.png",
+    landscape: "/images/02-reading-log-landscape.png",
+    alt: "Ink & Echoes project visual showing its reading log, book lookup, ratings, and notes interface.",
   },
   {
     number: "02",
     name: "Pathscribe",
     kind: "Selected project",
-    description: "Project details are being prepared for a verified case study.",
+    description: "A family travel tracker for recording visited countries and saving trip memories.",
     technologies: [],
-    visual: "path",
-    visualLabel: "Typographic artwork placeholder for Pathscribe, not a product screenshot",
-    note: "Project artwork · not a screenshot",
+    portrait: "/images/01-pathscribe-flyer-portrait.png",
+    landscape: "/images/02-pathscribe-flyer-landscape.png",
+    alt: "Pathscribe project visual showing a family travel tracker with a visited countries map.",
   },
 ];
 
-function ProjectArtwork({ project }) {
+function ProjectVisual({ project }) {
   return (
-    <div className={`project-artwork project-artwork--${project.visual}`} role="img" aria-label={project.visualLabel}>
-      <div className="project-artwork__top"><span>SELECTED WORK</span><span>{project.number} / 02</span></div>
-      {project.visual === "ink" ? (
-        <div className="ink-art">
-          <span className="ink-art__rule" />
-          <span className="ink-art__word">Ink<br /><i>&</i><br />Echoes</span>
-          <span className="ink-art__seal" aria-hidden="true">I·E</span>
-        </div>
-      ) : (
-        <div className="path-art">
-          <span className="path-art__line" aria-hidden="true" />
-          <span className="path-art__word">Path<br /><i>scribe</i></span>
-          <span className="path-art__coordinates">A PROJECT IN PROGRESS</span>
-        </div>
-      )}
-      <span className="project-artwork__note">{project.note}</span>
-    </div>
+    <picture className="project-visual">
+      <source media="(min-width: 681px)" srcSet={project.landscape} type="image/png" />
+      <img src={project.portrait} width="2160" height="2700" alt={project.alt} loading="lazy" decoding="async" />
+    </picture>
   );
 }
 
@@ -56,7 +43,7 @@ export default function WorkSection() {
         <div className="project-list">
           {projects.map((project, index) => (
             <article className={`project-row ${index % 2 ? "project-row--reverse" : ""}`} key={project.number}>
-              <ProjectArtwork project={project} />
+              <ProjectVisual project={project} />
               <div className="project-copy">
                 <div className="project-copy__meta"><span>PROJECT {project.number}</span><span>{project.kind}</span></div>
                 <h3>{project.name}</h3>
@@ -71,7 +58,7 @@ export default function WorkSection() {
             </article>
           ))}
         </div>
-        <p className="work-section__footnote"><span aria-hidden="true">↳</span> Case studies and verified product visuals are reserved for the next project batch.</p>
+        <p className="work-section__footnote"><span aria-hidden="true">↳</span> Case studies are reserved for the next project batch.</p>
       </Container>
     </section>
   );
