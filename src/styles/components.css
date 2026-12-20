@@ -761,20 +761,16 @@
   line-height: 1.8;
 }
 
-.about-section__signature {
+.about-section__aside {
   display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 2rem;
-  margin-top: clamp(4rem, 8vw, 8rem);
-  padding-top: 1rem;
-  border-top: 1px solid var(--color-line);
+  flex-direction: column;
+  align-items: flex-start;
 }
 
 .profile-portrait {
-  width: clamp(11rem, 18vw, 15rem);
+  width: min(15rem, 100%);
   flex: 0 0 auto;
-  margin: 0;
+  margin: clamp(2.5rem, 6vw, 5rem) 0 0;
 }
 
 .profile-portrait__image {
@@ -796,13 +792,22 @@
   text-transform: uppercase;
 }
 
+.about-section__signature {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: clamp(4rem, 8vw, 8rem);
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-line);
+}
+
 .about-section__signoff {
-  margin: 0 0 0.3rem auto;
+  margin: 0 0.3rem 0 auto;
   color: var(--color-muted);
   font-family: var(--font-serif);
   font-size: clamp(1rem, 1.7vw, 1.35rem);
   font-style: italic;
   line-height: 1.45;
+  text-align: right;
 }
 
 .about-section__signoff em {
@@ -1230,18 +1235,16 @@
   }
 
   .about-section__signature {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 1.5rem;
     margin-top: 3rem;
   }
 
   .profile-portrait {
-    width: min(14rem, 68vw);
+    width: min(11.25rem, 100%);
+    margin-top: 1.2rem;
   }
 
   .about-section__signoff {
-    margin: 0;
+    margin: 0 0.1rem 0 auto;
     font-size: 1.1rem;
   }
 

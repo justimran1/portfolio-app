@@ -5,7 +5,13 @@ export default function AboutSection() {
     <section className="about-section section-shell" id="about" aria-labelledby="about-title">
       <Container>
         <div className="about-section__grid">
-          <p className="eyebrow"><span className="section-index">04</span> A little about me</p>
+          <div className="about-section__aside">
+            <p className="eyebrow"><span className="section-index">04</span> A little about me</p>
+            <figure className="profile-portrait">
+              <img className="profile-portrait__image" src="/images/IMG_E2289.jpg" width="3024" height="3130" alt="Black-and-white portrait of Imran Olubodun in a white shirt and tie." loading="lazy" decoding="async" />
+              <figcaption>Imran Olubodun · Lagos, Nigeria</figcaption>
+            </figure>
+          </div>
           <div className="about-section__body">
             <h2 id="about-title">I care about the details that make software <em>useful.</em></h2>
             <div className="about-section__copy">
@@ -16,10 +22,6 @@ export default function AboutSection() {
           </div>
         </div>
         <div className="about-section__signature">
-          <figure className="profile-portrait">
-            <img className="profile-portrait__image" src="/images/IMG_E2289.jpg" width="3024" height="3130" alt="Black-and-white portrait of Imran Olubodun in a white shirt and tie." loading="lazy" decoding="async" />
-            <figcaption>Imran Olubodun · Lagos, Nigeria</figcaption>
-          </figure>
           <p className="about-section__signoff">Thoughtful work,<br /><em>made with care.</em></p>
         </div>
       </Container>
