@@ -4,15 +4,12 @@ import "../../components/atoms/PrimaryBtn/PrimaryBtn.css";
 import "../shared/Shared.css";
 import { motion, useAnimation } from "framer-motion";
 import { FaLinkedinIn, FaGithub, FaTwitter, FaInstagram } from "react-icons/fa";
-import { MdEmail, MdSend } from "react-icons/md";
-import emailjs from "@emailjs/browser";
+import { MdSend } from "react-icons/md";
 import Swal from "sweetalert2";
-import { useNavigate } from "react-router-dom";
 import { useInView } from "react-intersection-observer";
 import { headingAnimation, contactAnimation } from "../../hooks/useAnimation";
 import { BottomLine } from "../../components";
 const Contact = () => {
-  const navigate = useNavigate();
   const form = useRef();
   const [ref, inView] = useInView({ threshold: 0.3, triggerOnce: true });
   const [viewDiv, setViewDiv] = useState(false);

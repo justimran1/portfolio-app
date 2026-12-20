@@ -4,14 +4,6 @@ import readingBook from "../../../assets/reading-book.json";
 import business from "../../../assets/business-salesman.json";
 
 const Education = () => {
-  const defaultOptions = {
-    loop: true,
-    autoplay: true,
-    animationData: business,
-    rendererSettings: {
-      preserveAspectRatio: "xMidYMid slice",
-    },
-  };
   return (
     <div className="pt-24">
       <div className="mb-12">

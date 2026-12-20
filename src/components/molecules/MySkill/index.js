@@ -45,14 +45,6 @@ const MySkill = () => {
     },
   ];
 
-  const defaultOptions = {
-    loop: true,
-    autoplay: true,
-    animationData: man,
-    rendererSettings: {
-      preserveAspectRatio: "xMidYMid slice",
-    },
-  };
   return (
     <div className="pt-24">
       <h1 className="text-4xl font-semibold drop-shadow-md text-center mb-8">

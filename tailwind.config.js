@@ -12,11 +12,11 @@ module.exports = {
     themes: [
       {
         mytheme: {
-          primary: "rgba(145, 28, 255, 1)",
-          secondary: "#7e02f1d7",
-          accent: "#000000ff",
-          neutral: "#9ca3af",
-          "base-100": "#FFFFFF",
+          primary: "#e36b4f",
+          secondary: "#172126",
+          accent: "#ffffff",
+          neutral: "#647177",
+          "base-100": "#f5f4ef",
           info: "#3ABFF8",
           success: "#36D399",
           warning: "#FBBD23",
