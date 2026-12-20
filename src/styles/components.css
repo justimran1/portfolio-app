@@ -777,6 +777,7 @@
   display: block;
   width: 100%;
   aspect-ratio: 4 / 5;
+  height: 313px;
   border: 1px solid var(--color-line);
   background: var(--color-surface-raised);
   object-fit: cover;
@@ -1241,6 +1242,10 @@
   .profile-portrait {
     width: min(11.25rem, 100%);
     margin-top: 1.2rem;
+  }
+
+  .profile-portrait__image {
+    height: auto;
   }
 
   .about-section__signoff {
