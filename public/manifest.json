@@ -1,6 +1,6 @@
 {
-  "short_name": "berthutapea",
-  "name": "Gilbert Hutapea | Portfolio",
+  "short_name": "Imran",
+  "name": "Imran Olubodun | Software Engineer",
   "icons": [
     {
       "src": "favicon.png",
@@ -20,6 +20,6 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "theme_color": "#f7f7f3",
+  "background_color": "#f7f7f3"
 }
