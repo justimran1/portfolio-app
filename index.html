@@ -3,9 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f7f7f3" />
-    <meta name="description" content="Imran Olubodun — software engineer based in Lagos, Nigeria." />
+    <meta name="theme-color" content="#f4f1e8" />
+    <meta name="description" content="Imran Olubodun is a software engineer interested in AI-powered applications, backend systems and automation." />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem("portfolio-theme");
+          const preferred = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          document.documentElement.dataset.theme = saved === "dark" || saved === "light" ? saved : preferred;
+        } catch {
+          document.documentElement.dataset.theme = "light";
+        }
+      })();
+    </script>
     <title>Imran Olubodun — Software Engineer</title>
   </head>
   <body>

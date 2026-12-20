@@ -5,13 +5,15 @@ export default function Footer() {
   return (
     <footer className="site-footer">
       <Container className="site-footer__inner">
+        <a className="footer-brand" href="#top">{site.name}<span>.</span></a>
         <p className="site-footer__note">Independent software practice · {site.location}</p>
-        <div className="site-footer__links" aria-label="Contact and social links">
-          <a href={`mailto:${site.email}`}>Email</a>
-          <a href={site.links.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href={site.links.github} target="_blank" rel="noreferrer">GitHub</a>
-        </div>
-        <p className="site-footer__copyright">© {new Date().getFullYear()} {site.name}</p>
+        <nav className="site-footer__links" aria-label="Footer navigation">
+          <a href="#work">Work</a>
+          <a href={site.links.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href={site.links.github} target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href={`mailto:${site.email}`}>Email ↗</a>
+        </nav>
+        <p className="site-footer__copyright">© {new Date().getFullYear()}</p>
       </Container>
     </footer>
   );

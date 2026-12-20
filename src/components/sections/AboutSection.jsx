@@ -1,0 +1,22 @@
+import Container from "../layout/Container.jsx";
+
+export default function AboutSection() {
+  return (
+    <section className="about-section section-shell" id="about" aria-labelledby="about-title">
+      <Container>
+        <div className="about-section__grid">
+          <p className="eyebrow"><span className="section-index">04</span> A little about me</p>
+          <div className="about-section__body">
+            <h2 id="about-title">I care about the details that make software <em>useful.</em></h2>
+            <div className="about-section__copy">
+              <p>I’m a Computer Science graduate based in Lagos, Nigeria. I enjoy working through a problem carefully, understanding what a product needs to do, and making the interface and underlying logic feel like parts of the same whole.</p>
+              <p>My current direction is practical AI, backend engineering, and automation—areas I’m developing through steady project work and continued learning.</p>
+            </div>
+            <a className="text-action" href="https://www.linkedin.com/in/olubodunimran/" target="_blank" rel="noreferrer">More about my work <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div className="about-section__signature" aria-hidden="true"><span>IO</span><span>Thoughtful work, made with care.</span></div>
+      </Container>
+    </section>
+  );
+}

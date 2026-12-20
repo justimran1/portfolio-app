@@ -7,6 +7,7 @@
 html {
   min-width: 320px;
   scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
   background: var(--color-paper);
 }
 
@@ -21,6 +22,7 @@ body {
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  transition: color var(--transition-theme), background-color var(--transition-theme);
 }
 
 button,
@@ -51,7 +53,7 @@ svg {
 
 ::selection {
   color: var(--color-ink);
-  background: #cdd7ff;
+  background: var(--color-accent-soft);
 }
 
 :focus-visible {
