@@ -44,8 +44,8 @@ export default function Header() {
           <a className="primary-nav__link" href="#work" onClick={closeMenu}>Work</a>
           <a className="primary-nav__link" href="#about" onClick={closeMenu}>About</a>
           <a className="primary-nav__link" href="#contact" onClick={closeMenu}>Contact</a>
-          <a className="primary-nav__resume" href={site.links.resume} target="_blank" rel="noopener noreferrer" download="Imran-Olubodun-Resume.pdf">Download Résumé</a>
-          <a className="primary-nav__social" href={site.links.github} target="_blank" rel="noreferrer" onClick={closeMenu}>GitHub ↗</a>
+          <a className="primary-nav__resume" href={site.links.resume} target="_blank" rel="noopener noreferrer">Download Résumé</a>
+          <a className="primary-nav__social" href={site.links.github} target="_blank" rel="noopener noreferrer" onClick={closeMenu}>GitHub ↗</a>
         </nav>
         <div className="header-actions">
           <ThemeToggle theme={theme} onToggle={() => setTheme((current) => current === "dark" ? "light" : "dark")} />

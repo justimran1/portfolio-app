@@ -20,7 +20,7 @@ export default function HeroSection() {
             <div className="hero__actions">
               <a className="text-action text-action--primary" href="#work">Explore selected work <span aria-hidden="true">↘</span></a>
               <a className="text-action" href={`mailto:${site.email}`}>Get in touch <span aria-hidden="true">↗</span></a>
-              <a className="text-action text-action--resume" href={site.links.resume} target="_blank" rel="noopener noreferrer" download="Imran-Olubodun-Resume.pdf">Download Résumé <span aria-hidden="true">↗</span></a>
+              <a className="text-action text-action--resume" href={site.links.resume} target="_blank" rel="noopener noreferrer">Download Résumé <span aria-hidden="true">↗</span></a>
             </div>
           </div>
           <aside className="hero-index" aria-label="Areas of interest">
@@ -31,7 +31,7 @@ export default function HeroSection() {
               <li><span>02</span> Backend systems</li>
               <li><span>03</span> Automation</li>
             </ol>
-            <a className="hero-index__location" href={site.links.linkedin} target="_blank" rel="noreferrer">Lagos, Nigeria <span aria-hidden="true">↗</span></a>
+            <a className="hero-index__location" href={site.links.linkedin} target="_blank" rel="noopener noreferrer">Lagos, Nigeria <span aria-hidden="true">↗</span></a>
           </aside>
         </div>
         <div className="hero__bottomline">

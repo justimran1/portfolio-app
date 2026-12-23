@@ -18,7 +18,7 @@ export default function AboutSection() {
               <p>I’m a Computer Science graduate based in Lagos, Nigeria. I enjoy working through a problem carefully, understanding what a product needs to do, and making the interface and underlying logic feel like parts of the same whole.</p>
               <p>My current direction is practical AI, backend engineering, and automation—areas I’m developing through steady project work and continued learning.</p>
             </div>
-            <a className="text-action" href="https://www.linkedin.com/in/imran-olubodun-562aa934a/" target="_blank" rel="noreferrer">More about my work <span aria-hidden="true">↗</span></a>
+            <a className="text-action" href="https://www.linkedin.com/in/imran-olubodun-562aa934a/" target="_blank" rel="noopener noreferrer">More about my work <span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <div className="about-section__signature">

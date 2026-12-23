@@ -9,8 +9,8 @@ export default function Footer() {
         <p className="site-footer__note">Independent software practice · {site.location}</p>
         <nav className="site-footer__links" aria-label="Footer navigation">
           <a href="#work">Work</a>
-          <a href={site.links.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
-          <a href={site.links.github} target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href={site.links.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href={site.links.github} target="_blank" rel="noopener noreferrer">GitHub ↗</a>
           <a href={`mailto:${site.email}`}>Email ↗</a>
         </nav>
         <p className="site-footer__copyright">© {new Date().getFullYear()}</p>

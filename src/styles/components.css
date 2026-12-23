@@ -728,40 +728,54 @@ a.project-link:hover {
 
 .focus-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   border-top: 1px solid var(--color-line);
   border-bottom: 1px solid var(--color-line);
 }
 
 .focus-item {
-  min-height: 15rem;
-  padding: 1.2rem clamp(1rem, 2.5vw, 2.4rem) 2rem 0;
+  display: grid;
+  grid-template-columns: 2.5rem minmax(11rem, 0.55fr) minmax(0, 1.45fr);
+  align-items: start;
+  gap: 1rem;
+  padding-block: 1.1rem;
+  border-bottom: 1px solid var(--color-line);
 }
 
-.focus-item + .focus-item {
-  padding-left: clamp(1rem, 2.5vw, 2.4rem);
-  border-left: 1px solid var(--color-line);
+.focus-item:last-child {
+  border-bottom: 0;
 }
 
 .focus-item__number {
+  padding-top: 0.25rem;
   color: var(--color-accent);
 }
 
 .focus-item h3 {
-  max-width: 13ch;
-  margin: 3.2rem 0 0.8rem;
-  font-size: clamp(1.25rem, 2vw, 1.8rem);
+  margin: 0;
+  font-size: clamp(1.15rem, 1.7vw, 1.45rem);
   font-weight: 620;
   letter-spacing: -0.05em;
-  line-height: 1.1;
+  line-height: 1.25;
 }
 
-.focus-item p {
-  max-width: 19rem;
+.focus-item__content {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.focus-item__content p {
   margin: 0;
   color: var(--color-muted);
-  font-size: 0.88rem;
-  line-height: 1.7;
+  font-size: 0.84rem;
+  line-height: 1.6;
+}
+
+.focus-item__technologies {
+  color: var(--color-ink) !important;
+  font-family: var(--font-mono);
+  font-size: 0.62rem !important;
+  letter-spacing: 0.015em;
 }
 
 .focus-note {
@@ -1296,29 +1310,26 @@ a.project-link:hover {
     font-size: 0.57rem;
   }
 
-  .focus-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
   .focus-item {
-    min-height: auto;
-    padding: 1.1rem 0 1.5rem;
-  }
-
-  .focus-item + .focus-item {
-    padding-left: 0;
-    border-top: 1px solid var(--color-line);
-    border-left: 0;
+    grid-template-columns: 2.1rem minmax(0, 1fr);
+    gap: 0.55rem 0.75rem;
+    padding-block: 0.95rem;
   }
 
   .focus-item h3 {
-    max-width: none;
-    margin-top: 1.4rem;
-    font-size: 1.5rem;
+    font-size: 1.2rem;
   }
 
-  .focus-item p {
-    max-width: 24rem;
+  .focus-item__content {
+    grid-column: 2;
+  }
+
+  .focus-item__content p {
+    font-size: 0.84rem;
+  }
+
+  .focus-item__technologies {
+    font-size: 0.61rem !important;
   }
 
   .focus-note {
