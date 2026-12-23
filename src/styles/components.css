@@ -564,6 +564,73 @@
   font-size: 0.56rem;
 }
 
+.project-details {
+  display: grid;
+  gap: 0.65rem;
+  margin: 1.35rem 0 0;
+}
+
+.project-details > div {
+  display: grid;
+  grid-template-columns: 6.4rem minmax(0, 1fr);
+  gap: 0.8rem;
+}
+
+.project-details dt {
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+  font-size: 0.56rem;
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+}
+
+.project-details dd {
+  margin: 0;
+  color: var(--color-ink);
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 1.15rem;
+  margin-top: 1.5rem;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+  font-size: 0.61rem;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+a.project-link {
+  transition: color var(--transition-fast);
+}
+
+a.project-link:hover {
+  color: var(--color-accent);
+}
+
+.project-link--primary {
+  color: var(--color-ink);
+}
+
+.project-link--primary span {
+  color: var(--color-accent);
+}
+
+.project-link--unavailable {
+  color: var(--color-muted);
+  opacity: 0.78;
+}
+
 .project-status {
   display: inline-flex;
   align-items: center;

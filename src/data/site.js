@@ -5,6 +5,6 @@ export const site = {
   email: "olubodunalade@gmail.com",
   links: {
     github: "https://github.com/justimran1",
-    linkedin: "https://www.linkedin.com/in/olubodunimran/",
+    linkedin: "https://www.linkedin.com/in/imran-olubodun-562aa934a/",
   },
 };

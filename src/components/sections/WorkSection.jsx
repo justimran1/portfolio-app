@@ -1,28 +1,6 @@
 import Container from "../layout/Container.jsx";
 import SectionHeading from "../ui/SectionHeading.jsx";
-
-const projects = [
-  {
-    number: "01",
-    name: "Ink & Echoes",
-    kind: "Book discovery · reviews",
-    description: "A web application for discovering books and writing reviews.",
-    technologies: ["Node.js", "Express", "PostgreSQL"],
-    portrait: "/images/01-reading-log-portrait.png",
-    landscape: "/images/02-reading-log-landscape.png",
-    alt: "Ink & Echoes project visual showing its reading log, book lookup, ratings, and notes interface.",
-  },
-  {
-    number: "02",
-    name: "Pathscribe",
-    kind: "Selected project",
-    description: "A family travel tracker for recording visited countries and saving trip memories.",
-    technologies: [],
-    portrait: "/images/01-pathscribe-flyer-portrait.png",
-    landscape: "/images/02-pathscribe-flyer-landscape.png",
-    alt: "Pathscribe project visual showing a family travel tracker with a visited countries map.",
-  },
-];
+import { projects } from "../../data/projects.js";
 
 function ProjectVisual({ project }) {
   return (
@@ -33,12 +11,29 @@ function ProjectVisual({ project }) {
   );
 }
 
+function ProjectLinks({ project }) {
+  return (
+    <div className="project-links" aria-label={`${project.name} links`}>
+      <a className="project-link project-link--primary" href={project.links.source} target="_blank" rel="noreferrer">
+        Source code <span aria-hidden="true">↗</span>
+      </a>
+      {project.links.demo ? (
+        <a className="project-link" href={project.links.demo} target="_blank" rel="noreferrer">
+          Live demo <span aria-hidden="true">↗</span>
+        </a>
+      ) : (
+        <span className="project-link project-link--unavailable">Live demo currently offline</span>
+      )}
+    </div>
+  );
+}
+
 export default function WorkSection() {
   return (
     <section className="work-section section-shell" id="work" aria-labelledby="work-title">
       <Container>
         <SectionHeading index="01" eyebrow="Selected work" title="A small, considered selection." id="work-title">
-          Two projects stay in focus. Each is presented with care and without invented product imagery or claims.
+          Two independently built applications, presented with their technologies and project links.
         </SectionHeading>
         <div className="project-list">
           {projects.map((project, index) => (
@@ -48,17 +43,18 @@ export default function WorkSection() {
                 <div className="project-copy__meta"><span>PROJECT {project.number}</span><span>{project.kind}</span></div>
                 <h3>{project.name}</h3>
                 <p>{project.description}</p>
-                {project.technologies.length > 0 && (
-                  <ul className="technology-list" aria-label="Technologies used">
-                    {project.technologies.map((technology) => <li key={technology}>{technology}</li>)}
-                  </ul>
-                )}
-                <span className="project-status"><span aria-hidden="true" /> {project.technologies.length ? "Case study to follow" : "Details to follow"}</span>
+                <dl className="project-details">
+                  <div><dt>Contribution</dt><dd>{project.contribution}</dd></div>
+                  <div><dt>Architecture</dt><dd>{project.architecture}</dd></div>
+                </dl>
+                <ul className="technology-list" aria-label={`${project.name} technologies`}>
+                  {project.technologies.map((technology) => <li key={technology}>{technology}</li>)}
+                </ul>
+                <ProjectLinks project={project} />
               </div>
             </article>
           ))}
         </div>
-        <p className="work-section__footnote"><span aria-hidden="true">↳</span> Case studies are reserved for the next project batch.</p>
       </Container>
     </section>
   );
