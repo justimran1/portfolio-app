@@ -18,7 +18,7 @@ function ProjectLinks({ project }) {
         Source code <span aria-hidden="true">↗</span>
       </a>
       {project.links.demo ? (
-        <a className="project-link" href={project.links.demo} target="_blank" rel="noreferrer">
+        <a className="project-link" href={project.links.demo} target="_blank" rel="noopener noreferrer">
           Live demo <span aria-hidden="true">↗</span>
         </a>
       ) : (

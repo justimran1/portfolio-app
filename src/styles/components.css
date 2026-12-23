@@ -506,14 +506,15 @@
   position: relative;
 }
 
-.project-card-link::after {
+.project-card-link {
   position: absolute;
   z-index: 1;
   inset: 0;
-  content: "";
+  display: block;
+  cursor: pointer;
 }
 
-.project-card-link:focus-visible::after {
+.project-card-link:focus-visible {
   outline: 2px solid var(--color-accent);
   outline-offset: -5px;
 }
