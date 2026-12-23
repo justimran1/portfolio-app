@@ -944,7 +944,7 @@ a.project-link:hover {
 }
 
 .contact-panel {
-  min-height: 33rem;
+  min-height: 29rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -963,7 +963,7 @@ a.project-link:hover {
 
 .contact-panel__content {
   max-width: 52rem;
-  padding-block: 4.5rem;
+  padding-block: 3.25rem;
 }
 
 .contact-panel .eyebrow {
@@ -1382,7 +1382,7 @@ a.project-link:hover {
   }
 
   .contact-panel {
-    min-height: 29rem;
+    min-height: 26rem;
     padding: 1.1rem;
   }
 
@@ -1392,7 +1392,7 @@ a.project-link:hover {
   }
 
   .contact-panel__content {
-    padding-block: 4rem;
+    padding-block: 3.25rem;
   }
 
   .contact-panel h2 {

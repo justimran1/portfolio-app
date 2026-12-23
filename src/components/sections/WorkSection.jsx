@@ -32,18 +32,16 @@ export default function WorkSection() {
   return (
     <section className="work-section section-shell" id="work" aria-labelledby="work-title">
       <Container>
-        <SectionHeading index="01" eyebrow="Selected work" title="A small, considered selection." id="work-title">
-          Two independently built applications, presented with their technologies and project links.
-        </SectionHeading>
+        <SectionHeading index="01" eyebrow="Selected work" title="A small, considered selection." id="work-title" />
         <div className="project-list">
           {projects.map((project, index) => (
             <article className={`project-row ${index % 2 ? "project-row--reverse" : ""}`} key={project.number}>
               <a
                 className="project-card-link"
-                href={project.cardHref}
+                href={project.links.cardHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={project.cardLabel}
+                aria-label={project.links.cardLabel}
               />
               <ProjectVisual project={project} />
               <div className="project-copy">
