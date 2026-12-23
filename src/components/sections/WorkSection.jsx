@@ -14,7 +14,7 @@ function ProjectVisual({ project }) {
 function ProjectLinks({ project }) {
   return (
     <div className="project-links" aria-label={`${project.name} links`}>
-      <a className="project-link project-link--primary" href={project.links.source} target="_blank" rel="noreferrer">
+      <a className="project-link project-link--primary" href={project.links.source} target="_blank" rel="noopener noreferrer">
         Source code <span aria-hidden="true">↗</span>
       </a>
       {project.links.demo ? (
@@ -38,6 +38,13 @@ export default function WorkSection() {
         <div className="project-list">
           {projects.map((project, index) => (
             <article className={`project-row ${index % 2 ? "project-row--reverse" : ""}`} key={project.number}>
+              <a
+                className="project-card-link"
+                href={project.cardHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={project.cardLabel}
+              />
               <ProjectVisual project={project} />
               <div className="project-copy">
                 <div className="project-copy__meta"><span>PROJECT {project.number}</span><span>{project.kind}</span></div>

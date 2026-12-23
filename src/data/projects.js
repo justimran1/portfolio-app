@@ -13,6 +13,8 @@ export const projects = [
     links: {
       source: "https://github.com/justimran1/inks-echoes",
       demo: null,
+      cardHref: "https://github.com/justimran1/inks-echoes",
+      cardLabel: "Open Ink & Echoes source repository in a new tab",
     },
   },
   {
@@ -29,6 +31,8 @@ export const projects = [
     links: {
       source: "https://github.com/justimran1/family-travel-tracker",
       demo: "https://pathscribe-lilac.vercel.app/",
+      cardHref: "https://pathscribe-lilac.vercel.app/",
+      cardLabel: "Open Pathscribe live demo in a new tab",
     },
   },
 ];

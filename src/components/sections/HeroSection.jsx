@@ -20,6 +20,7 @@ export default function HeroSection() {
             <div className="hero__actions">
               <a className="text-action text-action--primary" href="#work">Explore selected work <span aria-hidden="true">↘</span></a>
               <a className="text-action" href={`mailto:${site.email}`}>Get in touch <span aria-hidden="true">↗</span></a>
+              <button className="text-action text-action--disabled" type="button" disabled title="Upload a résumé PDF to enable downloads">Download Résumé</button>
             </div>
           </div>
           <aside className="hero-index" aria-label="Areas of interest">
