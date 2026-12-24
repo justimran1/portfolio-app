@@ -1,64 +1,47 @@
-# Imran Olubodun
+# Imran Olubodun — Portfolio
 
-**Software Engineer | AI & Automation Enthusiast**
+A responsive, one-page portfolio built with React and Vite. It presents selected projects, technical focus, experience, and contact information.
 
-I’m a Computer Science graduate interested in building practical software products, backend systems, and AI-powered applications. I enjoy working across the stack—from designing user-facing experiences to building APIs, integrating databases, and automating workflows.
+## Highlights
 
-I’m currently strengthening my Python and software engineering fundamentals while exploring AI engineering, intelligent automation, data pipelines, and cloud infrastructure.
+- Selected work: Ink & Echoes and Pathscribe
+- Light and dark themes
+- Scroll-triggered reveals with staggered project and section details
+- Reduced-motion support
+- Project and profile links maintained in structured data
 
-- 🌍 Based in Lagos, Nigeria
-- 🌐 Portfolio: [olubodunimran.vercel.app](https://olubodunimran.vercel.app)
-- 💼 LinkedIn: [olubodunImran](https://www.linkedin.com/in/olubodunimran/)
-- 🧑‍💻 GitHub: [justimran1](https://github.com/justimran1)
+## Stack
 
----
+React 19, Vite 8, and CSS. The site uses no client-side router.
 
-## What I work with
+## Local development
 
-**Languages:** Python, JavaScript, SQL, HTML, CSS  
-**Frontend:** React, React Native, Expo, Tailwind CSS  
-**Backend:** Node.js, Express.js, REST APIs  
-**Databases:** PostgreSQL, Supabase  
-**Tools & platforms:** Git, GitHub, Postman, Docker (learning), Vercel, Render
+Requirements: Node.js 26.x and npm 11.x.
 
-I’m most comfortable building with JavaScript and PostgreSQL, and I’m actively developing stronger Python skills.
+```sh
+npm ci
+npm run dev
+```
 
-## Selected projects
+## Scripts
 
-### SnapStudy AI — AI-powered personalized learning
-A mobile learning application developed as my Computer Science final-year project. It is designed to turn learning materials into structured study resources and help students revise through generated flashcards, questions, and progress tracking.
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the local development server |
+| `npm run build` | Create the production build in `dist/` |
+| `npm run preview` | Preview the production build locally |
 
-**Focus areas:** React Native, Expo, Node.js, PostgreSQL, NLP, AI API integration, spaced-repetition concepts.
+## Project structure
 
-### Inks & Echoes — Book discovery and reviews
-A web application for discovering books and creating reviews, built with Node.js, Express, EJS, and PostgreSQL.
+- `src/components/layout/` — shared header, footer, container, and site layout
+- `src/components/sections/` — homepage sections
+- `src/components/ui/` — reusable interface components, including theme and reveal controls
+- `src/data/projects.js` — project descriptions, technologies, artwork, and links
+- `src/data/site.js` — profile links and contact details
+- `src/pages/HomePage.jsx` — homepage composition
+- `src/styles/` — design tokens, global styles, and component styles
+- `public/images/` — portfolio imagery
 
-**Focus areas:** server-rendered web development, REST APIs, database-backed features, and application structure.
+## Deployment
 
-### Developer portfolio
-A personal portfolio showcasing selected projects and experiments.
-
-**Focus areas:** React, responsive UI, animation, and frontend development.
-
----
-
-## Experience
-
-- **Software Engineering Intern — HIIT PLC:** Worked with PostgreSQL data modelling, database documentation, Git, Postman, and Python utilities during the software development lifecycle.
-- **Data organization and entry — Blueprints:** Supported data entry, organization, and spreadsheet-based workflows.
-
-## Current learning interests
-
-- Python and core software engineering
-- AI engineering and practical LLM integrations
-- Automation and reliable data pipelines
-- Cloud infrastructure and deployment
-- Testing, maintainability, and system design
-
----
-
-I value clear problem-solving, steady learning, and building software that solves real problems. I’m open to junior software engineering opportunities, internships, and collaborative projects.
-
----
-
-*Thanks for stopping by.*
+Vercel builds the site with `npm run build` and serves the generated `dist/` directory.

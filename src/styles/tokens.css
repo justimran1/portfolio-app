@@ -1,0 +1,49 @@
+:root {
+  color-scheme: light;
+  --color-paper: #f4f1e8;
+  --color-surface: #fbf9f4;
+  --color-surface-raised: #fffdf8;
+  --color-ink: #20221f;
+  --color-muted: #696b64;
+  --color-line: #d9d5c9;
+  --color-accent: #b64b32;
+  --color-accent-soft: #ead8ce;
+  --color-focus: #99402c;
+  --color-dark-panel: #232824;
+  --color-dark-panel-ink: #f5f1e8;
+
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-display: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --space-6: 4rem;
+  --space-7: 6rem;
+
+  --container-width: 1280px;
+  --page-gutter: clamp(1.25rem, 6vw, 6rem);
+  --radius-small: 0.35rem;
+  --radius-medium: 0.75rem;
+  --transition-fast: 180ms ease;
+  --transition-theme: 240ms ease;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-paper: #171a19;
+  --color-surface: #1e2321;
+  --color-surface-raised: #252b28;
+  --color-ink: #f1eee6;
+  --color-muted: #a5a79e;
+  --color-line: #393e39;
+  --color-accent: #e18468;
+  --color-accent-soft: #382a25;
+  --color-focus: #f09c7f;
+  --color-dark-panel: #222825;
+  --color-dark-panel-ink: #f3f0e9;
+}
