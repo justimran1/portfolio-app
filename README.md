@@ -1,29 +1,47 @@
 # Imran Olubodun — Portfolio
 
-A JavaScript portfolio built with React and Vite. The foundation uses a small custom CSS system and no client-side router; the current shell is intentionally minimal while the site is rebuilt in batches.
+A responsive, one-page portfolio built with React and Vite. It presents selected projects, technical focus, experience, and contact information.
 
-## Requirements
+## Highlights
 
-- Node.js 26 LTS (see `.nvmrc`)
-- npm 11
+- Selected work: Ink & Echoes and Pathscribe
+- Light and dark themes
+- Scroll-triggered reveals with staggered project and section details
+- Reduced-motion support
+- Project and profile links maintained in structured data
 
-## Development
+## Stack
+
+React 19, Vite 8, and CSS. The site uses no client-side router.
+
+## Local development
+
+Requirements: Node.js 26.x and npm 11.x.
 
 ```sh
 npm ci
 npm run dev
-npm run build
-npm run preview
 ```
 
-The production build is written to `dist/`. Vercel uses the same Node major version and runs `npm run build`.
+## Scripts
 
-## Structure
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the local development server |
+| `npm run build` | Create the production build in `dist/` |
+| `npm run preview` | Preview the production build locally |
 
-- `src/components/layout`: shared site frame, header, footer, and container
-- `src/components/ui`: small reusable interface components
-- `src/data/site.js`: verified profile links and contact details
-- `src/pages`: page-level composition
-- `src/styles`: design tokens, global rules, and component styling
+## Project structure
 
-The portfolio will feature exactly two retained projects: Ink & Echoes and Pathscribe. Project case studies are not part of this foundation.
+- `src/components/layout/` — shared header, footer, container, and site layout
+- `src/components/sections/` — homepage sections
+- `src/components/ui/` — reusable interface components, including theme and reveal controls
+- `src/data/projects.js` — project descriptions, technologies, artwork, and links
+- `src/data/site.js` — profile links and contact details
+- `src/pages/HomePage.jsx` — homepage composition
+- `src/styles/` — design tokens, global styles, and component styles
+- `public/images/` — portfolio imagery
+
+## Deployment
+
+Vercel builds the site with `npm run build` and serves the generated `dist/` directory.
