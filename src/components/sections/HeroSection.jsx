@@ -1,9 +1,10 @@
 import Container from "../layout/Container.jsx";
 import { site } from "../../data/site.js";
+import ScrollReveal from "../ui/ScrollReveal.jsx";
 
 export default function HeroSection() {
   return (
-    <section className="hero section-shell" id="top" aria-labelledby="hero-title">
+    <ScrollReveal as="section" className="hero section-shell" id="top" aria-labelledby="hero-title">
       <Container>
         <div className="hero__topline">
           <p className="eyebrow"><span className="eyebrow__mark" aria-hidden="true" /> Independent software practice</p>
@@ -12,7 +13,7 @@ export default function HeroSection() {
         <div className="hero__grid">
           <div className="hero__main">
             <p className="hero__intro">Hello, I’m <span>{site.name}</span>.</p>
-            <h1 className="hero__title" id="hero-title">Software engineer<br /><em>for products</em><br />and systems.</h1>
+            <ScrollReveal as="h1" className="hero__title" id="hero-title" variant="heading" delay={70}>Software engineer<br /><em>for products</em><br />and systems.</ScrollReveal>
             <div className="hero__summary-row">
               <p className="hero__summary">I’m interested in AI-powered applications, backend systems, and automation—building practical software from the interface through to the logic behind it.</p>
               <a className="round-link" href="#work" aria-label="Explore selected work"><span aria-hidden="true">↓</span></a>
@@ -39,6 +40,6 @@ export default function HeroSection() {
           <span>Scroll to explore <b aria-hidden="true">↓</b></span>
         </div>
       </Container>
-    </section>
+    </ScrollReveal>
   );
 }

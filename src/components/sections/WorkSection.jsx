@@ -1,13 +1,14 @@
 import Container from "../layout/Container.jsx";
 import SectionHeading from "../ui/SectionHeading.jsx";
+import ScrollReveal from "../ui/ScrollReveal.jsx";
 import { projects } from "../../data/projects.js";
 
 function ProjectVisual({ project }) {
   return (
-    <picture className="project-visual">
+    <ScrollReveal as="picture" className="project-visual" variant="image" delay={100}>
       <source media="(min-width: 681px)" srcSet={project.landscape} type="image/png" />
       <img src={project.portrait} width="2160" height="2700" alt={project.alt} loading="lazy" decoding="async" />
-    </picture>
+    </ScrollReveal>
   );
 }
 
@@ -30,12 +31,12 @@ function ProjectLinks({ project }) {
 
 export default function WorkSection() {
   return (
-    <section className="work-section section-shell" id="work" aria-labelledby="work-title">
+    <ScrollReveal as="section" className="work-section section-shell" id="work" aria-labelledby="work-title">
       <Container>
         <SectionHeading index="01" eyebrow="Selected work" title="A small, considered selection." id="work-title" />
         <div className="project-list">
           {projects.map((project, index) => (
-            <article className={`project-row ${index % 2 ? "project-row--reverse" : ""}`} key={project.number}>
+            <ScrollReveal as="article" className={`project-row ${index % 2 ? "project-row--reverse" : ""}`} key={project.number} delay={index * 100}>
               <a
                 className="project-card-link"
                 href={project.links.cardHref}
@@ -57,10 +58,10 @@ export default function WorkSection() {
                 </ul>
                 <ProjectLinks project={project} />
               </div>
-            </article>
+            </ScrollReveal>
           ))}
         </div>
       </Container>
-    </section>
+    </ScrollReveal>
   );
 }

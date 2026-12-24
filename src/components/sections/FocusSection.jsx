@@ -1,5 +1,6 @@
 import Container from "../layout/Container.jsx";
 import SectionHeading from "../ui/SectionHeading.jsx";
+import ScrollReveal from "../ui/ScrollReveal.jsx";
 
 function FocusIcon({ type }) {
   const common = {
@@ -81,21 +82,21 @@ const focusAreas = [
 
 export default function FocusSection() {
   return (
-    <section className="focus-section section-shell" aria-labelledby="focus-title">
+    <ScrollReveal as="section" className="focus-section section-shell" aria-labelledby="focus-title">
       <Container>
         <SectionHeading index="02" eyebrow="Technical focus" title="The questions I like working on." id="focus-title">
           A working toolkit across project work and ongoing technical development. Each project lists the technologies used in that work.
         </SectionHeading>
         <div className="focus-grid">
           {focusAreas.map((area) => (
-            <article className="focus-item" key={area.number}>
+            <ScrollReveal as="article" className="focus-item" key={area.number} delay={Number(area.number) * 55}>
               <span className="focus-item__number">{area.number}</span>
               <h3><FocusIcon type={area.icon} />{area.title}</h3>
               <div className="focus-item__content">
                 <p>{area.context}</p>
                 <p className="focus-item__technologies">{area.technologies.join(" · ")}</p>
               </div>
-            </article>
+            </ScrollReveal>
           ))}
         </div>
         <div className="focus-note">
@@ -103,6 +104,6 @@ export default function FocusSection() {
           <p>Practical AI engineering and software engineering fundamentals.</p>
         </div>
       </Container>
-    </section>
+    </ScrollReveal>
   );
 }
