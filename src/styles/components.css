@@ -752,11 +752,21 @@ a.project-link:hover {
 }
 
 .focus-item h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
   margin: 0;
   font-size: clamp(1.15rem, 1.7vw, 1.45rem);
   font-weight: 620;
   letter-spacing: -0.05em;
   line-height: 1.25;
+}
+
+.focus-item__icon {
+  width: 0.9rem;
+  height: 0.9rem;
+  flex: 0 0 auto;
+  color: var(--color-accent);
 }
 
 .focus-item__content {
